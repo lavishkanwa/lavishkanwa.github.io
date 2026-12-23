@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lavish Kanwa | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="logo">Lavish Kanwa</div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#positions">Positions</a>
+      <a href="#projects">Projects</a>
+      <a href="#github">GitHub</a>
+      <a href="#contact">Contact</a>
+      <button id="theme-toggle" type="button" aria-label="Toggle theme">Dark Mode</button>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <p class="eyebrow">B.Tech CSE @ IIT Kanpur (2023–Present)</p>
+    <h1>Hi, I'm Lavish Kanwa.</h1>
+    <p class="subtitle">
+      Fourth-year CSE undergraduate building cross-platform apps, REST APIs, computer vision pipelines, and interactive web interfaces.
+    </p>
+    <div class="hero-actions">
+      <a href="#projects" class="btn primary">View Projects</a>
+      <a href="https://github.com/Blackpearlghg" target="_blank" rel="noopener noreferrer" class="btn secondary">GitHub Profile</a>
+    </div>
+  </section>
+
+  <!-- About & Skills -->
+  <section id="about" class="section">
+    <h2>About &amp; Skills</h2>
+    <p class="section-text">
+      Computer Science and Engineering undergraduate at IIT Kanpur (CPI 6.0/10.0), CBSE XII (94.2%) and X (96.8%) at Yogiraj Public School, Kota, and NTSE 2021 scholar.
+    </p>
+    <div class="skills-grid">
+      <span class="skill-pill">C / C++</span>
+      <span class="skill-pill">Python</span>
+      <span class="skill-pill">Java</span>
+      <span class="skill-pill">Go</span>
+      <span class="skill-pill">C#</span>
+      <span class="skill-pill">Flutter</span>
+      <span class="skill-pill">PyTorch &amp; ONNX</span>
+      <span class="skill-pill">OpenCV &amp; scikit-learn</span>
+      <span class="skill-pill">NumPy, Pandas &amp; SciPy</span>
+      <span class="skill-pill">HTML &amp; CSS</span>
+      <span class="skill-pill">Git &amp; GitHub</span>
+      <span class="skill-pill">Unity &amp; Figma</span>
+    </div>
+  </section>
+
+  <!-- Work Experience -->
+  <section id="experience" class="section">
+    <h2>Experience</h2>
+    <div class="timeline">
+      <article class="card">
+        <div class="card-header">
+          <h3>Software Engineering Intern</h3>
+          <span class="date">May 2026 – Jul 2026</span>
+        </div>
+        <p class="company">EIP Sporting Solutions India Pvt. Ltd.</p>
+        <p>
+          Worked on frontend and backend components for a Sports Production as a Service platform integrated with an LMS, contributing to student, faculty, and public-facing modules, live-streaming and commentary features, testing, and staging deployments.
+        </p>
+      </article>
+
+      <article class="card">
+        <div class="card-header">
+          <h3>Software Developer Intern</h3>
+          <span class="date">2 Months</span>
+        </div>
+        <p class="company">Beckkon Systems Pvt. Ltd.</p>
+        <p>
+          Built Flutter frontend components, assisted with Go (Golang) REST API endpoints, integrated APIs with Flutter to display dynamic data, and collaborated via Git/GitHub.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Position of Responsibilities -->
+  <section id="positions" class="section">
+    <h2>Position of Responsibilities</h2>
+    <div class="timeline">
+      <article class="card">
+        <div class="card-header">
+          <h3>Organiser, RoboGames</h3>
+          <span class="date">Jan 2026 – Mar 2026</span>
+        </div>
+        <p class="company">Techkriti · IIT Kanpur</p>
+        <p>
+          Coordinated participating teams and on-ground operations for IARC, Techkriti Grand Prix, Manouvre, and Robowars. Served as a judge for Manouvre and handled logistics, participant queries, and prize distribution.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Projects (Horizontal Sliding List) -->
+  <section id="projects" class="section">
+    <div class="section-header-row">
+      <h2>Key Projects</h2>
+      <div class="slider-controls">
+        <button id="slide-prev" type="button" class="slider-btn" aria-label="Scroll projects left">←</button>
+        <button id="slide-next" type="button" class="slider-btn" aria-label="Scroll projects right">→</button>
+      </div>
+    </div>
+
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all" type="button">All</button>
+      <button class="filter-btn" data-filter="ml" type="button">ML / CV</button>
+      <button class="filter-btn" data-filter="web" type="button">Web</button>
+      <button class="filter-btn" data-filter="wearable" type="button">Wear OS</button>
+    </div>
+
+    <div class="projects-grid" id="projects-grid">
+      <article class="card project-card" data-category="ml">
+        <h3>Crowdsourced Water Anomaly Detector (CWAD)</h3>
+        <p class="tags">PyTorch · ONNX · Jan–Apr 2026 (CS776)</p>
+        <p>
+          Custom multi-scale object detection pipeline with RGB-Edge channel fusion, CBAM/SE attention, FPN+PANet neck, and composite BCE, CIoU, DFL, and NWD loss achieving 0.76 mAP@50.
+        </p>
+      </article>
+
+      <article class="card project-card" data-category="ml">
+        <h3>MNIST Inference &amp; PUF Analysis</h3>
+        <p class="tags">ML · EM · SVM · Jan–Apr 2026 (CS771)</p>
+        <p>
+          Single- and two-step Gaussian inference for MNIST reconstruction up to 51% missing pixels, EM with Ridge Regression + LinearSVC router, and Arbiter-PUF SVM sensitivity analysis.
+        </p>
+      </article>
+
+      <article class="card project-card" data-category="wearable">
+        <h3>Wearable IMU Telemetry &amp; Activity Recognition</h3>
+        <p class="tags">Java · Wear OS · Python · Jun 2026</p>
+        <p>
+          Native Wear OS app logging Accelerometer, Gyroscope, and PPG heart-rate streams to CSV with lifecycle and wake-lock handling, paired with a Python/LinearSVC activity and fall classifier.
+        </p>
+        <a href="https://github.com/Blackpearlghg/Wear_OS_app" target="_blank" rel="noopener noreferrer" class="card-link">View Repository →</a>
+      </article>
+
+      <article class="card project-card" data-category="web">
+        <h3>Echo Web Application</h3>
+        <p class="tags">Frontend · CS253 · Jan–Apr 2025</p>
+        <p>
+          Built blog creation and editing pages with reusable components on a 10-member frontend team, plus design docs, user manuals, and beta testing.
+        </p>
+        <a href="https://github.com/aryank2240/CS253-BitByBit-Project" target="_blank" rel="noopener noreferrer" class="card-link">View Repository →</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- Live GitHub Repos via REST API -->
+  <section id="github" class="section">
+    <h2>Live GitHub Repositories</h2>
+    <p class="section-text">Fetched dynamically from the GitHub REST API for <code>@Blackpearlghg</code>.</p>
+    <div id="github-repos" class="projects-grid">
+      <p>Loading repositories...</p>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <h2>Contact</h2>
+    <p class="section-text">
+      Email: <a href="mailto:lavishk23@iitk.ac.in" class="card-link">lavishk23@iitk.ac.in</a> ·
+      GitHub: <a href="https://github.com/Blackpearlghg" target="_blank" rel="noopener noreferrer" class="card-link">@Blackpearlghg</a>
+    </p>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 Lavish Kanwa · IIT Kanpur</p>
+  </footer>
+
+  <!-- RAG Chatbot Widget -->
+  <button id="chat-toggle" class="chat-fab" type="button" aria-expanded="false">
+    Ask About Me
+  </button>
+
+  <aside id="chat-panel" class="chat-panel" hidden>
+    <div class="chat-header">
+      <strong>Portfolio Assistant</strong>
+      <button id="chat-close" type="button" aria-label="Close chat">×</button>
+    </div>
+    <div id="chat-messages" class="chat-messages">
+      <div class="msg bot">Ask about my IIT Kanpur coursework, internships, or projects.</div>
+    </div>
+    <form id="chat-form" class="chat-form">
+      <input id="chat-input" type="text" placeholder="e.g., Tell me about CWAD..." required />
+      <button type="submit">Send</button>
+    </form>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
