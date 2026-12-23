@@ -128,10 +128,7 @@ chatForm.addEventListener("submit", async (e) => {
       throw new Error(`HTTP ${res.status}`);
     }
     const data = await res.json();
-    const sourcesText = Array.isArray(data.sources) && data.sources.length
-      ? `\nSources: ${data.sources.join(", ")}`
-      : "";
-    loadingMsg.textContent = (data.answer || "No answer returned.") + sourcesText;
+    loadingMsg.textContent = (data.answer || "No answer returned.");
   } catch (err) {
     loadingMsg.textContent = "Couldn't reach the RAG server at http://127.0.0.1:8000/api/chat.";
   }
